@@ -60,3 +60,6 @@ Para aceitar uma família v2: (1) descrição técnica mínima coerente; (2) dep
 O fundador escolhe fabricantes e linhas para o **primeiro lote**; as fontes e fichas propostas são registradas na base v2, com auditoria. **Não existem produtos reais importados neste commit.** O piloto comercial Cemar/Brum anterior segue como pesquisa separada, sem importação automática e sem publicar regras em Quadros.
 
 **Estado desta mudança:** apenas arquitetura/registro isolado e testes de não interferência. **Sem reset destrutivo, sem deploy exigido, sem mutação da v1 nem das listas.**
+
+## Continuidade 04/12/2026
+Piloto conversacional com quatro listas reais antes de produzir novo lote. Base v2 isolada permanece; catálogo interativo e Laura compartilham evidências. Neutralidade comercial e atributos condicionais aprovados. [Consolidado do piloto de 04/12](CONSOLIDADO-PILOTO-CONVERSACIONAL-2026-12-04.md). Nenhuma importação oficial.
