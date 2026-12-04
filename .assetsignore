@@ -5,6 +5,7 @@ node_modules/
 README.md
 wrangler.toml
 .assetsignore
+.gitignore
 x/ARQUITETURA-MODULAR.md
 x/integracao-sugestoes/README.md
 x/integracao-sugestoes/apps-script.gs
@@ -13,3 +14,15 @@ vendor/*-LICENSE.md
 vendor/*-NOTICE.txt
 vendor/*-package.json
 fonts/*-LICENSE.txt
+
+# Internal development artifacts; keep runtime and existing labs intact.
+x/docs/
+x/tests/
+**/sql/
+**/README.md
+**/.env
+**/.env.*
+**/.dev.vars
+**/.dev.vars.*
+**/*.pem
+**/*.key
