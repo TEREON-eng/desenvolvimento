@@ -4,7 +4,7 @@
 
 | Motor / camada | Implementação | Limite |
 | --- | --- | --- |
-| Shell/PWA/versão | x/index.html, x/pwa.js, x/sw.js, x/version.json | X.0.3.62 declarado, deploy efetivo por conferir |
+| Shell/PWA/versão | x/index.html, x/pwa.js, x/sw.js, x/version.json | X.0.3.63 declarado; preview HTTP verificada em 15/11, sem nova verificação |
 | Interface Lista e modal | x/listas/app.js, x/styles.css | fluxo integrado; Android não verificado |
 | Ficha e regras | x/catalogo/motor.js; x/fichario-x/fichas-lab-2026-11-12.json | 6 fichas LAB; nenhuma homologada |
 | Interpretação do novo pedido | x/catalogo/interpretador-condutores.js | hipóteses determinísticas de Condutores |
@@ -24,3 +24,6 @@
 **Texto/voz → hipóteses → confirmação humana → validação de ficha → lançamento no serviço de Listas → quantificação/relatório.** Interpretação não escreve em Lista; ficha não compra; grupo visual não determina equivalência; saída comercial não altera quantidade ou item de origem. Obras e Solicitações não substituem o motor de Listas.
 
 Não confundir interfaces implementadas com operações homologadas em dispositivo, contas ou sistemas externos. A arquitetura integral foi consolidada em [../ARQUITETURA-MODULAR.md](../ARQUITETURA-MODULAR.md).
+
+## Camadas propostas em 04/12 (não implementadas)
+Laura: interpretação/conferência; Juca: demanda comercial; Biblioteca: consulta interativa; calculadoras: dimensionamento e verificações. Base técnica compartilhada; serviço de listas e quantificação preservados. [Consolidado do piloto de 04/12](CONSOLIDADO-PILOTO-CONVERSACIONAL-2026-12-04.md).
