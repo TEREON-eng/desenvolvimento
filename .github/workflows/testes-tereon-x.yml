@@ -1,7 +1,7 @@
 name: TEREON X - testes do catálogo
 on:
   push:
-    branches: [desenvolvimento]
+    branches: [desenvolvimento, saneamento-2026-12-04]
   pull_request:
     branches: [main]
 jobs:
