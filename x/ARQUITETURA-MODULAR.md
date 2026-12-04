@@ -16,3 +16,6 @@
 
 ## Governança
 Cada mudança precisa de decisão, contrato afetado, caminhos/branch/SHA, testes automáticos, ensaio real, deploy conferido e aceite. Não remover função aprovada, não alterar main nem Fichário de origem por reflexo de laboratório. Histórico de propostas e debates na cópia integral e no [CHANGELOG](docs/CHANGELOG.md).
+
+## Proposta paralela 04/12
+Entrada conversacional isolada: texto original → hipóteses Laura → confirmação humana → validação determinística → lista estruturada. Base única com fichas/evidências/relações alimenta Biblioteca e calculadoras; Juca só sob demanda. Não alterar armazenamento, modal ou v1. [Consolidado](docs/CONSOLIDADO-PILOTO-CONVERSACIONAL-2026-12-04.md).
