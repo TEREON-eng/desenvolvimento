@@ -19,3 +19,6 @@ Selo **Consolidado** da ficha é maturidade estrutural; **Em revisão** é statu
 
 ## Aceite
 Testar Android/PWA, teclado, foco, toque, botão Parar do microfone, fallback de voz, visual compacto, 3 temas, edição, recarga, compartilhamento e retorno. Código/fixture sozinhos não comprovam visual homologado. Fontes: [Contratos](CONTRATOS-VIGENTES.md), [Regressão](TESTES-REGRESSAO.md), [História Vol.03](HISTORIA-TEREON-X-VOLUME-03.md).
+
+## Relatórios conversacionais — desenho aprovado 04/12
+Compacto por padrão, sem seletor de densidade; quantidade à direita, aplicação secundária, agrupamento por insumo/etapa. Escuro #141D19, faixas #0F3023, títulos #C7FF46, texto #E1E9E3, secundário #91AA99, divisores #FFFFFF0C; tema branco com faixas verdes suaves aprovado para impressão. Separar observações para compras, pendências técnicas e alertas. PDFs externos ao PWA, sem homologação de interface. [Consolidado do piloto de 04/12](CONSOLIDADO-PILOTO-CONVERSACIONAL-2026-12-04.md).
