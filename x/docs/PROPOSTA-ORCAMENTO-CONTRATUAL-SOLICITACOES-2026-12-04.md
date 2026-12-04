@@ -1,0 +1,15 @@
+# TEREON — Orçamento contratual e solicitações de materiais
+
+**04/12/2026 — decisão de escopo inicial do fundador; documentação, não implementação.**
+
+## Dois universos
+O orçamento oficial da obra é referência contratual imutável. Importar preservando arquivo original, identificação da versão, códigos, descrições, unidades, quantidades e valores originais. Não editar, sobrescrever ou reclassificar silenciosamente o contrato. Eventuais aditivos ou revisões oficiais serão referências separadas, com proveniência, sem apagar a origem. Solicitações são registros operacionais independentes, acumuláveis e rastreáveis. A lista técnica não equivale automaticamente a solicitação emitida. Laura conduz a lista; Juca entra sob demanda para preparar solicitação e análise comercial. Preservar responsabilidades dos motores e CT-01 a CT-16.
+
+## Escopo inicial decidido
+Apenas correspondências diretas entre material solicitado e linha orçamentária, com identidade técnica e unidade compatíveis, devidamente confirmadas. A IA pode propor vínculos; não alterar contrato nem confirmar equivalências duvidosas automaticamente. Guardar vínculos em estrutura separada, com origem e trilha de revisão. Acumular solicitações vinculadas e confrontar quantitativos com o orçamento, por obra e referência contratual. Alertar quando não houver correspondência direta ou quando a quantidade ultrapassar a referência, sem bloquear automaticamente a necessidade legítima. Ausência de correspondência direta não significa material fora do contrato: pode integrar composição de serviço. Não inferir composição, consumo indireto ou direito contratual nesta primeira fase. Análise de composição fica para futuro.
+
+## Propostas de implementação a validar
+Separar quantidade levantada, solicitada, aprovada, comprada e recebida. Indicador inicial de saldo de solicitações = quantidade contratual menos quantidade líquida de solicitações emitidas e vinculadas; não confundir com saldo físico, financeiro ou autorização de compra. Não descontar rascunhos, evitar dupla contagem de edições e cancelamentos, preservar histórico e conversões de unidade explícitas. Havendo múltiplas linhas contratuais plausíveis, pedir confirmação da alocação, sem duplicar quantidade. Alertas informativos e revisão humana. Cálculo determinístico; IA somente interpretação e sugestões. Importação deve preservar original e permitir validar mapeamento de colunas antes de ativar referência. Permissões por obra e proteção de dados contratuais. Nenhuma implementação, contratação, deploy ou mudança do orçamento efetuada.
+
+## Correção do lote piloto
+O fundador esclareceu que são **quatro listas no total**, incluindo EE José Lins do Rego e outras três ainda não recebidas. Esta correção prevalece sobre a contagem anterior de cinco registrada em RETOMADA-TEREON-CONVERSACIONAL-2026-12-04.md. As duas situações mencionadas são orçamento oficial e lista de solicitação, não um terceiro requisito pendente. Mantém-se o teto excepcional de R$ 50 e a preservação integral do aplicativo existente.
