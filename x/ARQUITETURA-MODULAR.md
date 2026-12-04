@@ -19,3 +19,5 @@ Cada mudança precisa de decisão, contrato afetado, caminhos/branch/SHA, testes
 
 ## Proposta paralela 04/12
 Entrada conversacional isolada: texto original → hipóteses Laura → confirmação humana → validação determinística → lista estruturada. Base única com fichas/evidências/relações alimenta Biblioteca e calculadoras; Juca só sob demanda. Não alterar armazenamento, modal ou v1. [Consolidado](docs/CONSOLIDADO-PILOTO-CONVERSACIONAL-2026-12-04.md).
+
+Próximo protótipo isolado deve manter origem e revisão por atributo, distinção proposta/confirmado/pendente e unidade original; exportar snapshots idênticos nos temas. [Resultado do piloto](docs/RESULTADO-PILOTO-QUATRO-LISTAS-2026-12-04.md). Não implementado.
