@@ -1,5 +1,9 @@
 > **CRONOLOGIA, NÃO REGRA VIGENTE · 14/11/2026.** Este documento preserva versões, decisões e tentativas no momento em que ocorreram. Menções antigas a “vigente”, CI “a executar” ou aceite parcial não substituem [Mestre](MESTRE-TEREON-X.md), [Contratos](CONTRATOS-VIGENTES.md) e [Estado atual](ESTADO-ATUAL.md).
 
+## 04/12/2026 — Retomada conversacional e piloto real (documentação)
+- Duas listas reais revisadas, relatórios compactos claro/escuro, aprendizado sobre marcas, combinações comerciais, disjuntores/barramentos, terminais e iluminação. Quatro listas no total.
+- Laura/Juca, conferência WhatsApp, orçamento contratual e Biblioteca interativa registrados como direção experimental, sem código ou despesa. [Consolidado do piloto de 04/12](CONSOLIDADO-PILOTO-CONVERSACIONAL-2026-12-04.md).
+
 ## 14/11/2026 — Saneamento documental sem mudança do aplicativo
 - Mestre, Contratos, Guia visual, Mapa de módulos, Arquitetura, Regressões e Plano de campo foram condensados como referências atuais; os documentos integrais anteriores foram conservados com sufixo PRE-SANEAMENTO.
 - O estado da execução CI de SHA 41c9088d... foi **falha**, não verde, no teste resumo-localizacao; sem prova de novo deploy.
