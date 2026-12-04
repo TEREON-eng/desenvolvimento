@@ -33,3 +33,6 @@ Atualizar a evidência no [Estado atual](ESTADO-ATUAL.md) quando houver nova exe
 
 ## Casos a implementar — piloto 04/12
 Testar neutralidade de marca sem troca de corrente, evidência por combinação SKU, atributo condicional sem bloqueio indevido, correção humana de mesa baixa, 70/80 A e compatibilidade dimensional/elétrica, retorno WhatsApp sem perda de origem, projeção clara/escura sem mudança de quantidades, orçamento original imutável, Juca somente sob demanda. Nenhum destes casos foi executado em código nesta rodada. [Consolidado do piloto de 04/12](CONSOLIDADO-PILOTO-CONVERSACIONAL-2026-12-04.md).
+
+### Casos adicionais do fechamento (a executar em código)
+ETEC Ângela: oito linhas, luvas e terminais em cobre estanhado, furo opcional, autofusão 10 m não confirmada. Oscar: cinco linhas, 11 rolos, cinco fitas; 1100 m só se rolo 100 m confirmado. Verificar soma de 100 linhas consolidadas por lista e 102 lançamentos, sem confundir com SKUs únicos. Testar exportação com pendências e igualdade de dados entre temas. [Resultado das quatro listas](RESULTADO-PILOTO-QUATRO-LISTAS-2026-12-04.md).
