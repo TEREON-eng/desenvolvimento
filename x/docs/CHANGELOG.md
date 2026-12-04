@@ -1,5 +1,8 @@
 > **CRONOLOGIA, NÃO REGRA VIGENTE · 14/11/2026.** Este documento preserva versões, decisões e tentativas no momento em que ocorreram. Menções antigas a “vigente”, CI “a executar” ou aceite parcial não substituem [Mestre](MESTRE-TEREON-X.md), [Contratos](CONTRATOS-VIGENTES.md) e [Estado atual](ESTADO-ATUAL.md).
 
+## 04/12/2026 — Fechamento do primeiro piloto manual
+- Quatro listas recebidas e revisadas, 100 insumos somados (102 lançamentos), oito PDFs claro/escuro; pendências explícitas. Preferências de cobre estanhado, fitas e unidade rolo documentadas; metragem não confirmada permanece hipótese. [Resultado das quatro listas](RESULTADO-PILOTO-QUATRO-LISTAS-2026-12-04.md). Sem implementação ou novo teste de código.
+
 ## 04/12/2026 — Retomada conversacional e piloto real (documentação)
 - Duas listas reais revisadas, relatórios compactos claro/escuro, aprendizado sobre marcas, combinações comerciais, disjuntores/barramentos, terminais e iluminação. Quatro listas no total.
 - Laura/Juca, conferência WhatsApp, orçamento contratual e Biblioteca interativa registrados como direção experimental, sem código ou despesa. [Consolidado do piloto de 04/12](CONSOLIDADO-PILOTO-CONVERSACIONAL-2026-12-04.md).
