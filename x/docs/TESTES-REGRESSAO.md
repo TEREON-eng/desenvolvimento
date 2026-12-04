@@ -30,3 +30,6 @@
 Exigir (1) workflow **inteiro verde no SHA**; (2) versão/URL publicadas realmente verificadas; (3) testes manuais de ponta a ponta no Android e nos canais de saída; (4) ficha técnica revisada na origem, sem publicação automática; (5) aceite explícito. Configuração do workflow, fixture e testes isolados **não** equivalem à aprovação completa.
 
 Atualizar a evidência no [Estado atual](ESTADO-ATUAL.md) quando houver nova execução, e registrar a evolução no [Changelog](CHANGELOG.md), sem empilhar cabeçalhos de versões antigas aqui.
+
+## Casos a implementar — piloto 04/12
+Testar neutralidade de marca sem troca de corrente, evidência por combinação SKU, atributo condicional sem bloqueio indevido, correção humana de mesa baixa, 70/80 A e compatibilidade dimensional/elétrica, retorno WhatsApp sem perda de origem, projeção clara/escura sem mudança de quantidades, orçamento original imutável, Juca somente sob demanda. Nenhum destes casos foi executado em código nesta rodada. [Consolidado do piloto de 04/12](CONSOLIDADO-PILOTO-CONVERSACIONAL-2026-12-04.md).
