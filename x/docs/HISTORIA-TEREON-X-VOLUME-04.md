@@ -10,3 +10,6 @@ Os relatórios compactos claro e escuro foram aprovados. As observações de com
 Pauta editorial futura: mostrar como uma lista real ensina o produto, sem expor nomes de escolas ou terceiros sem autorização. Nenhuma implementação, lançamento, homologação ou métrica de adoção demonstrada. O intervalo anterior não foi reconstruído por suposição.
 
 [Consolidado técnico](CONSOLIDADO-PILOTO-CONVERSACIONAL-2026-12-04.md).
+
+## Fechamento das quatro listas
+As duas listas menores completaram a amostra. A terceira confirmou cobre estanhado para emendas e terminais, e a quarta evidenciou o potencial de reutilizar preferências: apenas uma pergunta final sobre comprimento dos rolos. Não é prova quantitativa de produtividade, pois a complexidade dos casos difere. O lote chegou a 100 insumos somados, oito relatórios e nenhum gasto incremental registrado. As dúvidas não resolvidas viajaram com os documentos, sem virar confirmações fictícias. [Resultado das quatro listas](RESULTADO-PILOTO-QUATRO-LISTAS-2026-12-04.md).
