@@ -27,3 +27,5 @@ Não confundir interfaces implementadas com operações homologadas em dispositi
 
 ## Camadas propostas em 04/12 (não implementadas)
 Laura: interpretação/conferência; Juca: demanda comercial; Biblioteca: consulta interativa; calculadoras: dimensionamento e verificações. Base técnica compartilhada; serviço de listas e quantificação preservados. [Consolidado do piloto de 04/12](CONSOLIDADO-PILOTO-CONVERSACIONAL-2026-12-04.md).
+
+Estado do piloto manual: 4/4 listas, 100 insumos somados. Laura, Juca, Biblioteca interativa e integração de IA continuam propostas; nenhum módulo novo implantado. [Resultado das quatro listas](RESULTADO-PILOTO-QUATRO-LISTAS-2026-12-04.md).
