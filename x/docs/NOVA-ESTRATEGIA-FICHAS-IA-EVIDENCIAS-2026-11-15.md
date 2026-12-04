@@ -63,3 +63,5 @@ O fundador escolhe fabricantes e linhas para o **primeiro lote**; as fontes e fi
 
 ## Continuidade 04/12/2026
 Piloto conversacional com quatro listas reais antes de produzir novo lote. Base v2 isolada permanece; catálogo interativo e Laura compartilham evidências. Neutralidade comercial e atributos condicionais aprovados. [Consolidado do piloto de 04/12](CONSOLIDADO-PILOTO-CONVERSACIONAL-2026-12-04.md). Nenhuma importação oficial.
+
+Fechamento: quatro casos disponíveis para testes de propostas de ficha, especialmente terminais/luvas, isolação, iluminação, barramentos, proteção e condutores. Preferências de compra não são evidências de norma nem produtos homologados; sem importação automática. [Resultado das quatro listas](RESULTADO-PILOTO-QUATRO-LISTAS-2026-12-04.md).
