@@ -29,3 +29,6 @@ Data da primeira ideia, primeira semana com outra IA, registro mensurado de hora
 
 ## Governança
 Mestre e Contratos especificam o presente. Estado atual contém evidências e incertezas. O Diário conserva a trajetória, incluindo decisões depois rejeitadas, e o CHANGELOG preserva evolução técnica. Não eliminar episódios para “limpar” erros nem fazer da narrativa um contrato.
+
+## Continuidade 04/12/2026
+[Volume 04](HISTORIA-TEREON-X-VOLUME-04.md): retomada por demandas reais, aprendizado comercial e técnico, relatórios e catálogo interativo. Intervalo sem evidências não preenchido por suposição.
