@@ -10,6 +10,9 @@
 - [Guia visual](x/docs/GUIA-VISUAL-TEREON-X.md) · [Mapa de módulos](x/docs/MAPA-MODULOS.md) · [Regressão](x/docs/TESTES-REGRESSAO.md) · [Plano de campo](x/docs/FOCO-TESTE-CAMPO-17-11-2026.md).
 - [Índice histórico e proveniência](x/docs/HISTORIA-INDICE-E-VERIFICACAO-2026-11-14.md).
 
+## Prioridade experimental — 04/12/2026
+[TEREON Conversacional — decisões e situação das quatro listas](x/docs/CONSOLIDADO-PILOTO-CONVERSACIONAL-2026-12-04.md). Duas listas recebidas e revisadas manualmente; laboratório paralelo ainda não implementado. Aplicativo existente preservado.
+
 ## Aplicativo
 PWA em **x/**. Núcleo prioritário para ensaio supervisionado de 17/11/2026: **Listas → Fichas/Catálogo → Especificação → Compartilhamento**. Texto e voz opcionais alimentam um interpretador piloto de Condutores, que produz **propostas**, nunca confirma atributos automaticamente. Fotos são visão futura, não implementação. Universo/Obras/Diário são laboratórios, e Solicitações/Compras serão motores próprios.
 
