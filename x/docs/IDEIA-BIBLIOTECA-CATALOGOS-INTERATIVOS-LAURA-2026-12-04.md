@@ -1,0 +1,10 @@
+# TEREON — Biblioteca de catálogos interativos e Laura
+
+04/12/2026 — proposta discutida no piloto, sem implementação.
+
+A mesma base técnica com evidências comerciais deve alimentar a Biblioteca (consulta exploratória de configurações comerciais e dimensões, esquemas interativos), Laura (sugestões breves e opcionais durante a lista) e futuras calculadoras (dimensionamento e verificações). Não duplicar bases. Primeiro exemplo: terminal de compressão tipo olhal, seção nominal, diâmetro de furo, largura da palma e comprimento. Exibir combinações por produto/linha e fonte, não assumir que atributos de modelos diferentes podem ser combinados. Distinguir diâmetro real de furo de rosca nominal. Não inventar medidas. Permitir não especificar o furo quando a aplicação não exigir; sugerir opções comerciais para facilitar, sem bloquear a lista. Catálogo ilustrado não substitui desenho dimensional do fabricante.
+
+## Aprendizados José Lins
+Barramento vertical trifásico 225 A para 44 posições (Cemar como referência relatada); kits bifásicos 100 A de 24, 28, 42 e 16 posições, N e PE preferenciais. Neutro 2 polegadas x 5/16 polegada, 5 furos, isolador e ligação por parafusos; capacidade complementar para compra quando especificado dimensionalmente, dimensionamento elétrico independente. Caixa de passagem 300 x 300 mm, profundidade comercial padrão (120 mm como referência sugerida). Três barras com garra NH1. Minidisjuntor 70 A 3 kA e 80 A 10 kA mantidos; escalonamento 63/70 A é critério prático de seleção, não garantia de seletividade, inclusive para mesma curva C. Futuro motor deve verificar curvas, tolerâncias e tabelas de seletividade do fabricante. Diâmetro de olhal condicional à montagem, não pendência universal. Separar pendências técnicas, observações para compras e alertas de engenharia. PDFs ainda não atualizados com estas últimas confirmações.
+
+Manter foco nas quatro listas reais, registrar ideia da Biblioteca sem implementar agora. Sem alteração de app, catálogo oficial, main ou despesa.
