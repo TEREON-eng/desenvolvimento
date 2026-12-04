@@ -20,6 +20,7 @@
 - [TESTE-RECOMENDADOR-CONDUTORES-2026-11-15.md](TESTE-RECOMENDADOR-CONDUTORES-2026-11-15.md) — laboratório portátil e instruções de avaliação, sem mudar o app.
 
 ## Piloto conversacional — 04/12/2026
+[Resultado das quatro listas](RESULTADO-PILOTO-QUATRO-LISTAS-2026-12-04.md) — fechamento, casos 03/04, pendências e próximos testes.
 [Consolidado do piloto de 04/12](CONSOLIDADO-PILOTO-CONVERSACIONAL-2026-12-04.md) — referência consolidada de decisões, precedência e estado das listas.
 - [RETOMADA-TEREON-CONVERSACIONAL](RETOMADA-TEREON-CONVERSACIONAL-2026-12-04.md)
 - [PROPOSTA-CONFERENCIA-TECNICA-CONVERSACIONAL](PROPOSTA-CONFERENCIA-TECNICA-CONVERSACIONAL-2026-12-04.md)
